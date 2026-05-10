@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kesehatan Mental Digital</title>
+
+<style>
+    body{
+        margin:0;
+        font-family:Arial, sans-serif;
+        background:linear-gradient(135deg,#ffe0f0,#d9ecff);
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .container{
+        background:white;
+        padding:30px;
+        border-radius:20px;
+        width:360px;
+        text-align:center;
+        box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1{
+        color:#444;
+        margin-bottom:15px;
+    }
+
+    p{
+        font-size:17px;
+        color:#555;
+    }
+
+    button{
+        width:100%;
+        padding:14px;
+        margin-top:12px;
+        border:none;
+        border-radius:12px;
+        color:white;
+        font-size:16px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    button:hover{
+        transform:scale(1.03);
+    }
+
+    .pink{
+        background:pink;
+        color:#333;
+    }
+
+    .red{
+        background:#ff4d4d;
+    }
+
+    .blue{
+        background:#4da6ff;
+    }
+
+    #hasil{
+        margin-top:20px;
+        font-size:18px;
+        font-weight:bold;
+        color:#333;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Kesehatan Mental Digital</h1>
+    <p>Pilih kebiasaan digital yang ingin kamu lakukan:</p>
+
+    <button class="pink" onclick="scrollPagi()">
+        Scroll terus sampe pagi
+    </button>
+
+    <button class="red" onclick="istirahatSejenak()">
+        Matikan notifikasi dan istirahat sejenak
+    </button>
+
+    <button class="blue" onclick="postingFoto()">
+        Posting foto lama agar terlihat tetap eksis
+    </button>
+
+    <div id="hasil"></div>
+</div>
+
+<script>
+function scrollPagi(){
+    document.getElementById("hasil").innerHTML =
+    "😵 Kamu jadi kurang tidur, mata lelah, dan besok merasa ngantuk di sekolah.";
+}
+
+function istirahatSejenak(){
+    document.getElementById("hasil").innerHTML =
+    "🌿 Pikiran jadi lebih tenang, tubuh lebih rileks, dan kesehatan mental lebih terjaga.";
+}
+
+function postingFoto(){
+    document.getElementById("hasil").innerHTML =
+    "📸 Kamu tetap terlihat aktif di media sosial, tapi jangan lupa tetap jadi diri sendiri.";
+}
+</script>
+
+</body>
+</html>
